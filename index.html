@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-br from-black to-gray-700">
+  <div class="bg-gray-800 shadow-lg rounded-2xl p-6 w-full max-w-sm">
+    <input id="inp" type="text" placeholder="0"
+      class="w-full text-right text-white text-3xl bg-transparent border-none focus:outline-none p-4 rounded-lg mb-4 placeholder-gray-400 shadow-inner">
+    
+    <!-- Buttons Grid -->
+    <div class="grid grid-cols-4 gap-3">
+      <!-- Row 1 -->
+      <button class="bg-gray-600 text-white rounded-full p-4 text-lg font-bold op">AC</button>
+      <button class="bg-gray-600 text-white rounded-full p-4 text-lg font-bold op">DEL</button>
+      <button class="bg-gray-600 text-white rounded-full p-4 text-lg font-bold op">%</button>
+      <button class="bg-gray-600 text-white rounded-full p-4 text-lg font-bold op">/</button>
+
+      <!-- Row 2 -->
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">7</button>
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">8</button>
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">9</button>
+      <button class="bg-gray-600 text-white rounded-full p-4 text-lg font-bold op">-</button>
+
+      <!-- Row 3 -->
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">4</button>
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">5</button>
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">6</button>
+      <button class="bg-gray-600 text-white rounded-full p-4 text-lg font-bold op">+</button>
+
+      <!-- Row 4 -->
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">1</button>
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">2</button>
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">3</button>
+      <button class="bg-gray-600 text-white rounded-full p-4 text-lg font-bold op">+</button>
+
+      <!-- Row 5 -->
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">00</button>
+      <button class="bg-gray-700 text-white rounded-full p-4 text-lg font-bold">0</button>
+      <button class="bg-gray-600 text-white rounded-full p-4 text-lg font-bold op">.</button>
+      <button class="bg-orange-500 text-white rounded-full p-4 text-lg font-bold equalbtn">=</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
